@@ -1,0 +1,132 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    height:100%;
+    width:100%;
+}
+main{
+    background-color:black;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+.heading{
+    text-align: center;
+    font-size:3rem;
+    color: white;
+}
+
+.logo{
+    width: 50px;
+    height: 60px;
+    display: block;
+    margin: 0 auto;
+}
+
+.card-container{
+    display: flex;
+    padding:0px 70px;
+    width: 100%;
+    justify-content: space-between;
+}
+.card{
+    background-color:black;
+    width: 230px;
+    height: 300px;
+    border: 3px solid orange;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card img{
+    width: 80%;
+    height: 60%;
+    object-fit: contain;
+    align-self: center;
+}
+.card-top{
+    display: flex;
+    background-color:black;
+    width: fit-content;
+    padding: 5px 5px;
+    margin: 10px 10px;
+    border: 3px solid orange;
+    border-radius: 20px;
+}
+
+
+.card-top i, .card-top p{
+    color: white;
+    font-size:0.8rem;
+}
+.card-bottom{
+   display: flex;
+   flex-direction: column;
+}
+
+.card-bottom {
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+.card-bottom h2{
+    margin-top: 2px;
+    color: orange;
+    text-align: center
+}
+
+.bottom{ 
+    height: 40%;
+    padding: 20px;
+    margin-top: 20px;
+    margin-left: 65px;
+    margin-right: 65px;
+    gap: 30px;
+    display: flex;
+    border: 2px solid orange;
+    border-radius: 20px;
+}
+.bottom-right p{
+    width: 50%;
+    margin: 10px;
+    color: white;
+}
+
+.bottom-right h2{
+    color: white;
+    margin: 10px;
+}
+
+.explore{
+    border: 2px solid orange;
+    border-radius: 20px;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.explore p{
+    width: auto;
+    margin: 0;
+    color: white;
+    white-space: nowrap;
+}
+
+.explore i{
+    color: white;
+}
+
+
